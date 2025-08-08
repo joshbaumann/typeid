@@ -1,5 +1,5 @@
 {
-    "name": "basecodeoy/typeid",
+    "name": "joshbaumann/typeid",
     "description": "A package to easily make use of TypeId with PHP.",
     "license": "MIT",
     "type": "library",
@@ -15,11 +15,11 @@
             "role": "Developer"
         }
     ],
-    "homepage": "https://github.com/basecodeoy/typeid",
+    "homepage": "https://github.com/joshbaumann/typeid",
     "support": {
-        "issues": "https://github.com/basecodeoy/typeid/issues",
-        "source": "https://github.com/basecodeoy/typeid",
-        "security": "https://github.com/basecodeoy/typeid/blob/main/.github/SECURITY.md"
+        "issues": "https://github.com/joshbaumann/typeid/issues",
+        "source": "https://github.com/joshbaumann/typeid",
+        "security": "https://github.com/joshbaumann/typeid/blob/main/.github/SECURITY.md"
     },
     "require": {
         "php": "^8.3",
@@ -27,7 +27,6 @@
         "ramsey/uuid": "^4.7.6"
     },
     "require-dev": {
-        "basecodeoy/standards": "^1.1.1",
         "symfony/yaml": "^7.2.0"
     },
     "autoload": {
